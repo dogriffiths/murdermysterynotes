@@ -65,3 +65,12 @@ The nursery hut. The smell of baby powder, and wood chip and urine and faces. Th
 - The windows open to let the cool air in
 - Children ignoring me
 - Never going to leave this place
+* 7 School layout
+* 8 Rewrite sentences
+** It was a windowless building with peeling paint and a graffiti-covered door that dangled from one hinge
+*** The door dangled from a hinge that was its only point of contact with the windowless building. The only pint that was not peeling off was the graffiti.
+*** The paint was peeling off the windowless building. A door, hanging by a single hinge, was covered in graffiti.
+*** A graffiti-covered door hung from a single hinge. The building it was attached too was windowless and its paint was peeling.
+*** It was a windowless building with peeling paint. A graffiti-covered door was dangling from one hinge
+**** The building was windowless. What paint remained was peeling off. In the centre stood a door covered in graffiti. It dangled from its only hinge.
+**** The building was windowless. What paint remained was peeling off. The doorway had been sprayed with graffiti and the words "Keep out" were brushed in red. It dangled from a single hinge.

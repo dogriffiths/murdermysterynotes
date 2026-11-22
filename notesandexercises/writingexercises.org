@@ -84,9 +84,79 @@ It's a comfortable room. I think most people would agree with that. But it was n
 * Writing opening paragraph
 ** A cosy crime
 There was a body slumped against the wall. The first snow of February had lightly covered her eyes such that, even if they'd been still able to see, the sight of the spire of St Mary's in Oxenden would have just been a misty shadow to her. The verger muttered a short prayer over her. He knew the vicar, a low churchman, would not approve of praying for the dead, but then he would never know.
+- INTELLECTUAL
+- VISUAL
 ** A Brit grit or noir story
 There was a body slumped against the wall. This was really inconvenient for Patel in the Oppo post. Was the man dead? Likely not, but he'd still have to call it in, just in case. He just hoped that intelligence made up a decent cover story. Through his zoom lens, he saw the ambulance and police escort arriving 15 minutes later. There was sudden activity in the drugs house. He saw a leather bag tossed out a window to a roadman in the back yard, who quickly pulled back corrugated sheeting and threw it into a pre-dug put. Patel marked it on the map. He knew now where to find her.
+- VISUAL
 ** A police procedural
 There was a body slumped against a wall. She certainly wasn't going to touch it, and was ordered to make sure no one else did either. While she would ocassionally turn around to check it, her plan was to get through the next hour or so looking at it as little as possible. Was it a suicide? She'd seen her fair share of them, and the wrists had been slit. But where was the blood? Perhaps soaked into the earth of the woodland. Did they have to clear up blood in a wood? Probably not. Particularly in a shitty little council park like this one. Let the rats do it, most likely.
+- INTELLECTUAL
+- VISUAL
 ** A howdunnit novel
 There was a body slumped against a wall. The flies in the room told her it must have been at least 3 days. The larvae shells told her that. She tilted the body to one side and inspected the buttocks. Lividity marks showed it had not been moved in that time. She checked the arms. No injection marks. Perhaps the feet? None their either. Likely not a heroin addict. The vaginal swabs would show if she was a sex worker.
+- INTELLECTUAL
+- VISUAL
+* Rewrite to use all cortices
+** A cosy crime
+There was a body slumped against the wall. The first snow of February had lightly covered her eyes such that, even if they'd been still able to see, the sight of the spire of St Mary's in Oxenden would have just been a misty shadow to her. The verger muttered a short prayer over her, as the rooks cawing provided a litany. The smell of yesterday's bonfire, the incense. He knew the vicar, a low churchman, would not approve of such thoughts, nor of praying for the dead, but then he would never know.
+- INTELLECTUAL
+- VISUAL
+- KINAES
+- AUDIO
+** A Brit grit or noir story
+There was a body slumped against the wall. This was really inconvenient for Patel in the Oppo post. Was the man dead? Likely not, but he'd still have to call it in, just in case. He turned from the camera, and took a swig of the dark, stale instant coffee he was currently living on. He made the call on the radio. The beeps of the police bandwidth in his ears. He just hoped that intelligence made up a decent cover story. Through his zoom lens, he saw the ambulance and police escort arriving 15 minutes later. There was sudden activity in the drugs house. He saw a leather bag tossed out a window to a roadman in the back yard, who quickly pulled back corrugated sheeting and threw it into a pre-dug put. It did it so quickly it was likely his main job in the operation. Patel marked it on the map. He knew now where to find her.
+- VISUAL
+- KINAES
+- AUDIO
+- INTELLECTUAL
+** A police procedural
+There was a body slumped against a wall. She certainly wasn't going to touch it, and was ordered to make sure no one else did either. Not that there was anyone around this late. A rustling in the trees. Likely a squirrel? While she would ocassionally turn around to check it, her plan was to get through the next hour or so looking at it as little as possible. She could smell the bodily fluids. Was it a suicide? She'd seen her fair share of them, and the wrists had been slit. But where was the blood? Perhaps soaked into the earth of the woodland. Did they have to clear up blood in a wood? Probably not. Particularly in a shitty little council park like this one. Let the rats do it, most likely.
+- INTELLECTUAL
+- VISUAL
+- AUDIO
+- KINAES
+** A howdunnit novel
+There was a body slumped against a wall. The flies in the room told her it must have been at least 3 days. The larvae shells confirmed. The bodily fluids had stained the floorboards, leaving a damp, musty aroma. Outside she heard the officers laughing and joking. One was playing a youtube video. She tilted the body to one side and inspected the buttocks. Lividity marks showed it had not been moved in that time. She checked the arms. No injection marks. Perhaps the feet? None their either. Likely not a heroin addict. The vaginal swabs would show if she was a sex worker.
+- INTELLECTUAL
+- VISUAL
+- KINAES
+- AUDIO
+* Scarpetta
+** Text
+Brain tissue clung like wet, grey lint to the sleeves of Dr Kay Scarpetta’s surgical gown, and the front of it was splashed with blood. Stryker saws whined, running water drummed and bone dust sifted through the air like flour. Three tables were full. More bodies were on the way. It was Tuesday, January 1, New Year’s Day. She didn’t need to rush toxicology to know her patient had been drinking before he pulled the shotgun’s trigger with his toe. The instant she’d opened him up, she detected the putrid pungent smell of booze as it breaks down in the body…
+** Where are we?
+The morgue. The description of the water, the bone dust, the saws
+*** Visual
+- Splashed with blood (SURGICAL)
+- Full tables (THREE FULL)
+*** Intellect
+- Brain tissue like wet lint (WET, GREY)
+- Bone dust like flour
+- Booze breaks down in the body
+*** Kinaes
+- Smell of booze (PUTRID PUNGENT)
+*** Audio
+- Water drummed (RUNNING)
+- Saws whined
+** What kind of novel?
+A howdunnit
+** Rewrite cosy crime
+There was a body slumped against the wall. The February snow had covered her eyes so thickly that, even if she could still see, the spire of St Mary's in Oxenden would have been nothing but a shadow. The verger muttered a prayer. The rooks' cawing sounded like a litany to him, and the embers of yesterday's bonfire smelled like incense. He knew the vicar would not approve of such thoughts, nor of praying for the dead, but then he would never know.
+- INTELLECTUAL
+- VISUAL
+- KINAES
+- AUDIO
+** Historical "body by the wall"
+*** 100 years ago
+There was a body slumped against a wall. Henry nudged the drunk with his toe, who fell sideways into the milk bottles. The man's Derby fell off his head and rolled onto its tip. He began to snore. Henry grasped the door handle and found that it was unlocked. As he stepped gently into the hallway he smelled the flop sweat of the residents. There was a movement on the floor above him. He reached for the truncheon in his pocket.
+*** 200 years ago
+There was a body slumped against a wall. Even though it was August, her skin was cold. The "Charlies" stood some way off, calming the crowd. There was an indistinct cry and laughter. He took one arm and it had resistance at the elbow, indicating rigor had set in. A barge passed by. The rowers paused briefly, to take in the scene. There was muttering before they set off again in the direction of Bermondsey. He checked his pocket watch. She had likely died between 10 o'clock and midnight. That would fit with the final patrol of the night watchman around the docks at half-past 9. He gestured to the nearest Charlie.
+
+"I will need help getting her onto the cart". The man nodded. Fotheringay removed the cloak from the ground where he had been kneeling on it, and put it back on. The Charlie took down the sides of the small body cart. The doctor put his white gloves in his pocket before saying "I shall take the head and you shall take the feet". The sky was starting to lighten over the dockyard. If they could get the body on the cart now, they stood a good chance of getting it to the small shed that operated as the local mortuary before Sun was up. 
+
+Fotheringay grasped the woman's shoulders. "It will be stiff so it might be tricky to get it on the cart".
+
+As the Charlie grasped the feet to lift her, he was surprised as how light she was. Then, with a shock, he realised. The two legs slipped clear of the petticoats that covered them.
+
+They had been cleanly separated from the rest of the body.
