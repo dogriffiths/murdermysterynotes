@@ -1,3 +1,55 @@
+* For book
+
+
+*** Expand the crime: who, how, where, when, why.
+
+**** Who
+
+Lucas da Silva
+
+**** How
+
+His boyfriend dies of natural causes. He cuts the hand off the corpse and buries the corpse.
+
+**** Where
+
+He lives North of the river. His boss is moving South.
+
+**** When
+
+Present day
+
+**** Why
+
+Lucas is completely owned by the gang boss Lauren. He wants freedom and he wants to not be involved in crime. His boyfriend needs life-saving care that Lauren provides. When his boyfriend dies, he no longer needs it. But is Lucas tries to flee, he will be killed.
+
+*** Add a sentence for each suspect.
+
+**** Lauren
+
+Crime boss who might have killed Lucas for some sort of betrayal
+
+**** Derek the Gorilla
+
+Might have killed Lucas on Lauren's orders. Or might have done it because he feared Lucas would uncover him as a mole for ther Gang leader. Derek is actually the mole for the undercover gang squad
+
+**** Other Gang Leader
+
+Leads a group of roadmen in South London, and he might have killed Lucas as a way of threatening Lauren
+
+**** Lucas' boyfriend
+
+Might have killed Lucas because he was afraid that Lucas was leaving him
+
+**** Neighourhood rights man
+
+Might have killed Lucas because he was involved in the disappearance of his son
+
+**** Lauren's lawyer
+
+Might have had Lucas killed because he would have uncovered him as the mole. He wants Lauren inside so he can take over the gang and do a deal with the roadmen.
+
+
 * Required things
 ** 90,000 words
 *** 820 words per chapter (4-ish pges)
@@ -32,3 +84,164 @@
 *** Make last item in the list something memorable, to draw away from the clue further
 ** Have a "whirlpool" activity around a static central character to provide scene
 ** Locate place with people and actions rather than adjectives
+** Characters
+*** Backup charactrer for sleuth (woman detective?)
+*** Professional tension of problems (police chief?)
+*** Background for victim (crime boss, news agent, property manager)
+*** Eye witnesses (crime boss plus others for other crimes)
+*** Those who provide insight into characters (news agent? Others?)
+*** To provide motives
+*** To create red herrings
+** Types of characters
+*** "Overtly" major characters
+*** A "hidden" major character (the murderer)
+**** Reader must still understand them as much as any other major character
+***** Motives
+***** Methods
+***** Weaknesses
+***** Thought processes (the reader will only *think* they understand this)
+*** Several minor characters who are "possible" major characters (false suspects)
+**** Need to understand them as well as the reader thinks they understand the murderer
+*** Other minor characters (witnesses etc.)
+*** You must meet the killer early in the book
+**** Include relevant details in a way that is not obvious
+*** Walk on characters
+**** Taxi drivers etc. 
+**** Needed for plot
+**** Don't spend long on their character
+
+
+* Questions
+** Who killed (or intends to kill or threaten) whom – why, how, where and when? 
+Lucas did not kill his boyfriend. His boyfriend died of natural causes. Lucas them removed his hand, tattoooed it and sent it to the crime boss to make it appear that he (Lucas) was dead
+** How is this discovered? 
+The hand is delivered to the crime boss
+** What is the result? 
+A murder enquiry opens.
+** Who else is affected, threatened or involved? 
+The crime boss blames the roadman leader. 
+** What sort of person was the murderer? Or, if you plan a thriller, what motivates the threat? 
+Lucas wants to escape the gang. The only way he can be sure he is not tracked down is by faking his death
+** What sort of person was the victim/corpse? 
+Lucas is a criminal. A thief.
+** What sort of person solved or prevented the crime? 
+Leighton is a gig worker. He mostly delivers food on his bike. 
+** What wrong turns, if any, did the investigation take? 
+They arrest the gang leaders in the belief that they did the murder
+** Who, apart from the murderer, had anything to hide?
+The roadman leader is not known to police. He has a job fixing mobile phones in a shop. The gorilla is working undercover for the police. The gangster's lawyer is working as an informer for the roadman leader. 
+** What is different about this episode/murder that interests me? (If you aren't interested yourself, why should your reader be?)
+The person they are chasing, is the one they believe is the victim.
+* Don'ts
+** No elaborate disguises
+** No identical twins or secret passages
+** No poisons or complex new devices
+** Murder not committed by "shifty foreigners"
+** Avoid posh houses, hunt balls, and tennis parties
+** Don't let the sleuth do it
+* Key idea
+A man wants to escape a criminal gang so he sends his dead boyfriend's hand to the crime boss to fake his own death.
+* Resolution requires effort
+* How does he work it out?
+** He knows man in the helmet is right handed
+** He knows Lucas' boyfriend is left handed
+** He knows the dismembered hand is left handed (it's not right)
+** The men are undertakers
+** Lucas did his own prison tattoo
+** The tattoo on the dismembered hand is too fresh
+* Jonathan Creek example (Jack in the Box S01E02)
+** Man dies whilst in locked bunker
+** Clues
+*** He knew man killed the girl
+**** The bodyguard confessed (bit sneaky that one; not very fair because it appears right at the end)
+*** He knew Jack paid him to do it
+**** Letters about fudge that he doesn't eat
+**** Notes on envelopes
+**** The script to Jungle Jack
+*** He knew that Jack was murdered
+**** Jack Holiday couldn't physically shoot himself
+
+*** He knew how he did it
+**** 100 watt bulb in a 40 watt packet
+**** Cotton wool
+**** Brick next to concrete
+**** Toilet can't fit by the wall
+*** Other details done in the grace note
+* The Final Delivery
+** Man fakes his own death by tattooing his hand like his own and sending it to his gang boss
+** Clues https://claude.ai/artifact/AEprp7XDDdVoa8Q2M6s4o1#02d010df-db6b
+*** Lauren believe the hand is B's
+**** B went missing the week before
+***** She sent people to his flat to clean things up
+***** They found a mess and neither A nor B
+**** It has the tattoo she remembers
+**** It has the bracelet that he wore 
+***** B has had it cleaned at a jewellers to mostly remove his DNA
+***** B got some of A's blood on it
+*** The hand is not B's 
+**** The hand is a right-handed one, and it has a writing callus
+**** B is left-handed from a photo
+*** The hand is from a different body
+**** DNA test shows it came from A, the son of C
+***** DNA test of C to try and identify him shows results
+***** DNA test of the hand from A (the excuse for showing it is that they are both Albanian)
+***** Fake DNA tests of person C)and hand (actually person A, but misleading it to be person B) https://claude.ai/artifact/AEprp7XDDdVoa8Q2M6s4o1#02d010df-db6b
+*** B was the man who sent it
+**** Message on wrapped hand "You've lost one. You will loose another."
+**** Message to landlord about "Dear Mr Khan, I’m sorry the rent is late again. I don’t want to loose the flat over this. I’ll bring the rest on Friday."
+***** Written on the back of an envelope that Lucas received on the monday of the week he went missing
+****** Monday: received letter about something inocuous. A dies.
+****** Monday/Tuesday: Lucas removing hand from body and dying hair (so he can't see the landlord)
+****** Wednesday morning: landlord comes for rent
+****** Wednesday: sent note to landlord
+****** Thursday: cleans up flat, and then fake-trashes it
+****** Monday of the following week: Lauren's gang find the flat in a mess and A and B missing. They remove a lot of stuff.
+****** Friday: sent hand to Lauren
+*** B is still alive
+**** The note on the delivered hand is smudged 
+**** The video of the man at the chicken shop shows he is left handed
+**** The landlord takes in B's cat, but it's since gone missing.
+**** Another reference to B being gentle and loving animals. Perhaps when Lauren is talking to police.
+** Denouement
+*** Earlier Leighton has taken another friday order to Lauren. He catches her when she's driving somewhere important. He is a bit chaotic and puts it on her passenger seat. Whilst doing that he slips a phone under the passenger seat. As she drives away, he uses his phone to show he is tracking it.
+**** So bossman has to mention early on that Lauren always has the same order every friday.
+**** He can arrange to take it for her.
+**** Bossman can simply tell the real rider that someone else took it.
+*** When C goes missing, B sends a note to police saying Lauren killed C. That she has had lots of people killed.
+*** Then C's body appears. So the police trust him.
+*** B has been collecting the papers of people who were smuggled and then died. A cleanup crew would remove the bodies. He was supposed to destroy the papers but didn't.
+*** B tells police to stake-out a lockup and that Lauren will arrive there before midnight.
+*** B contacts Lauren from his phone. Says he's a voice from "the past", and that the police will raid the lockup the next morning.
+*** Lauren goes to the lockup. Sees the box of papers. A note in a left-handed script says that she should look inside the lockup.
+*** Lauren unlocks it. The police arrest her.
+*** The fact that she has the key shows that it's her. The documents are for missing people.
+*** The documents, the payment stuff inside the garage match up. They also agree with yellow interpol notices of missing people. People pay debts for months after a person travels. Lauren might have kept charging for people who died.
+*** They arrest her and match her with the evidence.
+*** B is some way away watching.
+*** Leighton is near him. He has been tracking Lauren and looking for unusual trips. This is one. It's very late at night. He can explain that he knew that following Lauren would bring him to B.
+*** Leighton explains the plot.
+**** B was one of the reception crew for smuggled people.
+***** Structure of the gang
+****** Organiser: Lauren
+****** Recruiters: in countries like Albania
+****** Transporters: people who do the smuggling
+****** Safe-house keepers: this is what B is
+****** Money handlers: move payments and launder money. Perhaps this is the evidence in the lockup.
+****** Enforcers: like the people who kill C. Perhaps also the clean up crew.
+****** Document suppliers: provide false papers once in the country (like Alan saw in Oxford Street)
+**** He would host people at his flat as a safe house for a couple of days.
+**** Sometimes people would not survive the journey. Instead of going to his flat, a "cleanup crew" would strip the bodies for identifying docs and B would have the job of destroying them.
+**** Instead he kept them.
+**** Eventually A arrived alive, but died after a couple of days in B's flat.
+**** He had the same tattoo as B. 
+**** B hid A in a forest. Removed his hand.
+**** Made the flat look like it had been trashed.
+**** Went into hiding.
+**** A week later he sent the hand and his bracelet to Lauren with the threatening note.
+**** He decided that he need her to be arrested. It was safe now that he was "dead"
+**** He watched C. He wanted to find a way of telling him where his son was.
+**** He saw the kidnapping/murder.
+**** He reported it to police. He knew the people who took him would kill him.
+**** He then hatched the plot to capture Lauren.
+*** B agrees to give evidence against Lauren.
+*** In the grace note, it's explained he gets a lighter sentence. The police woman adopts his cat.
