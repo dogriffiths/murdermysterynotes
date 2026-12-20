@@ -175,20 +175,35 @@ A man wants to escape a criminal gang so he sends his dead boyfriend's hand to t
 ***** She sent people to his flat to clean things up
 ***** They found a mess and neither A nor B
 **** It has the tattoo she remembers
+SCENE: Interview. 
 **** It has the bracelet that he wore 
+SCENE: Interview.
 ***** B has had it cleaned at a jewellers to mostly remove his DNA
+SCENE: Mentioned in denouement.
+SCENE: Mentioned in hand forensic scene. DNA matches A.
 ***** B got some of A's blood on it
 *** The hand is not B's 
 **** The hand is a right-handed one, and it has a writing callus
+SCENE: Mentioned in hand forensic scene
 **** B is left-handed from a photo
 *** The hand is from a different body
+SCENE: Leighton is shown the photo of B writing left-handed. His right hand with the tattoo is flat on the table. That's the hidden way of saying that he's left handed.
 **** DNA test shows it came from A, the son of C
 ***** DNA test of C to try and identify him shows results
+SCENE: C being taken off the street
+SCENE: C's body being found
+SCENE: Forensic scene of C's body.
 ***** DNA test of the hand from A (the excuse for showing it is that they are both Albanian)
+SCENE: Forensic scene of hand
 ***** Fake DNA tests of person C)and hand (actually person A, but misleading it to be person B) https://claude.ai/artifact/AEprp7XDDdVoa8Q2M6s4o1#02d010df-db6b
+SCENE: Forensic scene of hand
+SCENE: Forensic scene of C's body
 *** B was the man who sent it
 **** Message on wrapped hand "You've lost one. You will loose another."
+SCENE: Delivery scene
+SCENE: Interview of Lauren asking about message.
 **** Message to landlord about "Dear Mr Khan, I’m sorry the rent is late again. I don’t want to loose the flat over this. I’ll bring the rest on Friday."
+SCENE: Leighton seeing the landlord
 ***** Written on the back of an envelope that Lucas received on the monday of the week he went missing
 ****** Monday: received letter about something inocuous. A dies.
 ****** Monday/Tuesday: Lucas removing hand from body and dying hair (so he can't see the landlord)
@@ -199,25 +214,89 @@ A man wants to escape a criminal gang so he sends his dead boyfriend's hand to t
 ****** Friday: sent hand to Lauren
 *** B is still alive
 **** The note on the delivered hand is smudged 
+SCENE: Leighton sees the note from the delivery
 **** The video of the man at the chicken shop shows he is left handed
+SCENE: Interview with Leighton
 **** The landlord takes in B's cat, but it's since gone missing.
+SCENE: Detectives go to flat
 **** Another reference to B being gentle and loving animals. Perhaps when Lauren is talking to police.
+SCENE: Interview with Lauren. Just mentions he's an animal lover. Good with kids. 
+
+* The Final Delivery: revision TODOs
+
+** Plot holes (fix first)
+*** TODO [#A] Write a one-page timeline of what really happened
+A's arrival and death, the hand, the body, B's exit, the trashing, the delivery.
+*** TODO [#A] Decide what happens to A's body (Ch 27, 39, 42)
+Who moves it, how it is found, and why the cleaning crew don't realise it isn't B.
+*** TODO [#A] Explain why the CCTV doesn't solve the case (Ch 8, 27)
+Does B leave on camera? Does A ever come out? Set up a back exit, gap or blind spot early.
+*** TODO [#A] Deal with B's own prints and DNA in the flat (Ch 13, 39)
+Also explain how police tell B's profile from the other young man's.
+*** TODO [#A] Fix what the police know about the informant (Ch 16, 19, 21, 35)
+Do they connect the packages to the threat note? Answer "same handwriting?"
+*** TODO [#A] Give Lauren a reason to involve the police (Ch 1-2)
+One option: Leighton sees the hand and reports it, forcing her to play the worried employer.
+
+** Structure
+*** TODO [#A] Bring Leighton in much earlier and more often (first viewpoint is Ch 18)
+Give him a life, a want and a reason to care.
+*** TODO [#A] Motivate Leighton's choices (Ch 34, 37, 39)
+Why lie to the Detective, track Lauren and protect B?
+*** TODO Remove the luck from the phone plant (Ch 37-38)
+He plants it before B has summoned Lauren.
+*** TODO Bury the misspelling in the rent note (Ch 18)
+Hide it in a busier document.
+*** TODO Shorten B's explanation (Ch 39)
+Let Leighton prove the key points on the page; leave B the why.
+*** TODO Resolve the roadman thread (Ch 4-36)
+Show that B's note caused the war, and settle what happens to the roadman.
+*** TODO Make B answer for the deaths he causes (Ch 39, 42)
+The deputy and the lawyer affect his sympathy and light sentence.
+
+** Smaller points
+*** TODO Give A a reason for the writing callus (Ch 12-13)
+C could mention that his son was always writing.
+*** TODO Have someone carry the guilt for C's death (Ch 16-20)
+Probably the Detective.
+*** TODO Set up the Sergeant's quarrel with his sister (Ch 17, 41)
+*** TODO Justify showing Leighton the case files (Ch 15, 25)
+Desperate Detective, with a consequence.
+*** TODO Explain why police don't test for paternity (Ch 23, 32)
+*** TODO Develop the roadman gang and garage man (Ch 4, 22, 24, 30)
+Names and inner lives, to avoid stereotype.
+*** TODO Check "rent is latte" (Ch 18)
+Fix it unless it is a deliberate clue.
+*** TODO Retitle Scene 43 (Ch 39)
+It repeats Scene 42's "Denouement at the lockup - Lauren".
 ** Denouement
 *** Earlier Leighton has taken another friday order to Lauren. He catches her when she's driving somewhere important. He is a bit chaotic and puts it on her passenger seat. Whilst doing that he slips a phone under the passenger seat. As she drives away, he uses his phone to show he is tracking it.
 **** So bossman has to mention early on that Lauren always has the same order every friday.
 **** He can arrange to take it for her.
 **** Bossman can simply tell the real rider that someone else took it.
+SCENE: Leighton plants the phone in Lauren's car
 *** When C goes missing, B sends a note to police saying Lauren killed C. That she has had lots of people killed.
+SCENE: B contacts police and says Lauren killed C.
 *** Then C's body appears. So the police trust him.
+SCENE: Body is discovered. Detective notes the informant was right.
 *** B has been collecting the papers of people who were smuggled and then died. A cleanup crew would remove the bodies. He was supposed to destroy the papers but didn't.
+SCENE: Denouement at the lockup.
 *** B tells police to stake-out a lockup and that Lauren will arrive there before midnight.
+SCENE: B contacts Lauren and the police.
 *** B contacts Lauren from his phone. Says he's a voice from "the past", and that the police will raid the lockup the next morning.
+SCENE: B contacts Lauren and the police.
 *** Lauren goes to the lockup. Sees the box of papers. A note in a left-handed script says that she should look inside the lockup.
+SCENE: Denouement at the lockup
 *** Lauren unlocks it. The police arrest her.
+SCENE: Denouement at the lockup
 *** The fact that she has the key shows that it's her. The documents are for missing people.
+SCENE: Grace note
 *** The documents, the payment stuff inside the garage match up. They also agree with yellow interpol notices of missing people. People pay debts for months after a person travels. Lauren might have kept charging for people who died.
+SCENE: Grace note
 *** They arrest her and match her with the evidence.
+SCENE: Lockup
 *** B is some way away watching.
+SCENE: Lockup
 *** Leighton is near him. He has been tracking Lauren and looking for unusual trips. This is one. It's very late at night. He can explain that he knew that following Lauren would bring him to B.
 *** Leighton explains the plot.
 **** B was one of the reception crew for smuggled people.
@@ -243,5 +322,91 @@ A man wants to escape a criminal gang so he sends his dead boyfriend's hand to t
 **** He saw the kidnapping/murder.
 **** He reported it to police. He knew the people who took him would kill him.
 **** He then hatched the plot to capture Lauren.
+SCENE: Lockup
 *** B agrees to give evidence against Lauren.
+SCENE: Lockup
 *** In the grace note, it's explained he gets a lighter sentence. The police woman adopts his cat.
+SCENE: Grace note
+* Plot line
+** LAUREN: Hand delivered (hand delivery. Woo-hoo!)
+** DETECTIVE: Interview of Lauren
+** B: B watches Lauren leave. Lauren is explaining to lawyer that this was caused by that scumbag roadman.
+** DETECTIVE: Interview of Leighton
+** ROADMAN/NARRATOR: Introduction of roadman as a nerd running a phone stall. Indicate he is something more
+** DETECTIVE: Detective tells chief of lines of investigation (bike rentals, sending off hand for forensics)
+** C: C contacts Lauren. Lauren threatens him.
+** DETECTIVE: Detectives visit flat. Always people coming and going. Last one was a foreigner a few days before the disappearance. Talks about people arriving en masse. Then the flat was a mess.
+** ROADMAN: One of roadman's drug houses is raided. It's made clear to him that Lauren caused it to happen.
+** DETECTIVE: Police intelligence brief the police about people smuggling network. CHief unhappy. Tells detective to make progress.
+** B: B watching C
+** DETECTIVE: Detective contacts Leighton again.
+** ROADMAN: Roadman makes plans to attack Lauren's gang
+** LANDLORD: Leighton visits the landlord. He complains about all the stuff left behind. In the landlord's folder he finds the note from B apologizing for missing the rent. Date and time. Misspelling.
+** B: C gets taken off the street
+** DETECTIVE: Forensic report about hand
+** LAUREN: Roadman attempts to kill two of Lauren's henchmen.
+** DETECTIVE: B contacts police about C being killed
+** NARRATOR: C turns up dead
+** DETECTIVE: Forensic report about C
+** DETECTIVE: Leighton gets forensic reports
+** NARRATOR: Bossman explains about Lauren always having the same delivery every Friday
+** NARRATOR/LEIGHTON: Leighton plants tracking phone in Lauren's car
+** B: B sends messages to police and Lauren
+** (SCENE 1) LAUREN: Lauren arrives at lockup and gets arrested. (SCENE 2) B: Leighton explains case. B agrees to hand himself in.
+** DETECTIVE: Grace note. Burial of A and C in London. Detective adopts cat. Lauren gets long sentence. B a short one.
+* TMC Version
+** Puzzle
+*** A person fakes their death by delivering a hand that looks like theirs
+**** Someone dies of natural causes (A)
+**** Person B cuts of their hand and sends it to Lauren
+** Solution
+*** The hand is not B
+**** Hand is a right hand
+**** B is left-handed
+*** B sent the hand
+**** Mis-spelling of lose/loose
+***** Note with the hand
+***** A note to the landlord
+** Scenes/beats for main solution
+*** Right-hand is delivered with the note
+**** Note: "You've lost one. Back away or you'll loose another"
+*** The forensic report mentions he hand has a callus on the left-side of the middle finger
+*** Leighton recognizes that the callus is writing callus
+*** The photo of the 'victim' (B) shows he is left-handed
+*** Leighton sees the note from B with the mis-spelling of 'lose/loose'
+**** Misdirection: make it look like the interesting thing is the date of the note (it's witten on an envelope)
+** Other plots
+*** The sergeant's sister is working as a prostitute while he's out at work (comic relief)
+*** The roadman (not a roadman, but a marijuana kingpin)
+*** Alex is working for Lauren inside the police to keep her under the radar
+*** The lawyer is secretly working to overthrow Lauren?
+*** The clean-up crew are independent killers
+** Translations
+*** People smuggling -> cannabis growing
+*** Lawyer dying -> lawyer escaping death
+*** Alex being violent -> Alex threatening police harrassment
+*** C dying -> C being in a coma
+** Arcs
+*** B
+**** Fakes his death
+**** Buries the body in the garden of a house being converted (he has a builders van)
+**** Is standing at a bus station. He decides not to go
+**** Different cannabis farms start to be empty. Lauren assumes it's the work of roadman
+**** All of the documentation and a lot of the cash is in a lockup
+**** B calls Lauren at the end as a "voice from the past" saying to meet at the lockup
+**** The police receive a phone call giving them the location of the body of the victim
+**** The police start to dig up the body
+**** Lauren arrives at the lockup. Unlocks it and its full of evidence
+**** The police are there
+**** Lauren arrested
+**** Back at the house, the body's face is uncovered. It is not B's.
+**** Leighton sits next to B looking down at the lockup. "Nice cat"
+**** He explains how he knew what happened
+**** At the last moment, B walks down and hands himself in. 
+** Leighton
+*** Delivers the hand
+*** Follows the builders and pretends to make a delivery to talk to them (perhaps he gives them free food and they start talking)
+*** They explain that they do the bulk of the work, but that they have a sparks who comes in and does the final stuff
+*** This is B. Perhaps one of them says how creepy it was
+*** Leighton works out where the body is buried
+*** Leighton confronts B at the end

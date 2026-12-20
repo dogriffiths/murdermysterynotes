@@ -1,0 +1,47 @@
+* Puzzle
+Man (B) fakes his own death by sending his boss a severed hand that has a tattoo like his and his bracelet
+* Inferences -> Clues -> Scenes
+** Lauren and police believes the hand belongs to B
+*** B went missing the week before
+**** SCENE: Lauren mentions it to lawyer before delivery
+*** It has the same tattoo she remembers
+**** SCENE: Interview with Lauren
+*** It has B's thin black cord bracelet with a slightly frayed knot
+**** SCENE: Interview with Lauren
+*** It has blood that matches the blood in the flat
+**** SCENE: Bin liner full of blooded cloths found in the communal bin (B know it won't be picked up for 2 weeks)
+*** It matches prints found in B's flat
+**** SCENE: Print on a glass by a chair in the lounge. Palm print on the ceramic hob ("right again" hidden in a list of other stuff. FInger prints can also appear in the forensics report with "R" next to them long after people have forgotten the dismembered hand was a right? That way can skip mentioning right-handness of the prints earlier)
+** The hand is not B's
+*** The hand is a right-hand
+**** SCENE: In Lauren's interview mention that it's right handed
+*** The hand belongs to a right-handed person
+**** SCENE: Forensics shows it has a callus on the middle finger. Hide it in a list
+**** SCENE: Leighton works out the person is right handed when he's writing something and looks at his own hand. 
+**** SCENE: Denouement. He explains the significance in the denoument. He has the same writing callus.
+*** B is left-handed
+**** SCENE: Find a photo in B's flat where he has the tattoo
+**** SCENE: SHow that photo to Leighton in anther scene. Describe in more detail. He has the right hand visible and he's writing with the other hand
+** B was the man who sent it
+*** Note with the hand says "Back off if you don't want to loose another". Note at the flat to the landlord says "I do not want to loose the flat"
+**** SCENE: Interview with Lauren. "Back off" note. Focus on the back-offness, asking exactly what the person meant by that
+**** SCENE: Leighton is showed the note later on. 80gsm paper. So a print-shop like Ryman or Staples. Cut down the paper so no tracking dots (forensic showed both). Why cut it down? If it's a public print shop, the person could hide the message they want printed in the middle of a larger document in case of a nosey employee
+**** SCENE: Leighton sees the note to the landlord on the back of an envelope. "Sorry I am late with the rent. I do not want to loose the flat. I will bring you the money on Friday. My apologies."
+* Suspects
+** Lauren
+*** Fake Motive
+Wants to kill Kola and wants to make it look like someone else did it
+** Lawyer
+*** Fake motive
+
+** Clive Williams
+*** Fake motive
+Might want to scare Lauren from his patch
+** Clean-up crew
+*** Fake motive
+Lawyer might have paid them to do it
+** Tyrell Morgan (Clive Williams deputy and - secretly - his son)
+*** Fake motive
+Might want to fit-up Clive Williams so he can take over
+** Police intelligence officer
+*** Fake motive
